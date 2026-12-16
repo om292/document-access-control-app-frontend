@@ -1,4 +1,4 @@
-const BASE = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080').replace(/\\/$/, '');
+const BASE = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080').replace(/\/$/, '');
 
 export const routes = {
   csrf: '/api/auth/csrf',
@@ -53,7 +53,7 @@ export async function api(path, opt = {}) {
     : await res.text();
 
   if (!res.ok) {
-    throw new Error(data?.message || data?.error || `HTTP ${res.status}`);
+    throw new Error(data?.message || data?.error || ('HTTP ' + res.status));
   }
 
   return data;
