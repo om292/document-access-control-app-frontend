@@ -53,10 +53,12 @@ The frontend is intended to be deployed as a Vite project on Vercel. The `vercel
 
 Do not place database credentials, JWT signing secrets, or other private values in `VITE_` variables. Frontend environment variables are included in the browser bundle.
 
-## Backend
+## Live deployment and submission links
 
-Backend GitHub repository: https://github.com/om292/document-access-control-app
+- Frontend GitHub repository: https://github.com/om292/document-access-control-app-frontend
+- Frontend live URL: https://document-access-control-app-fronten.vercel.app
+- Backend GitHub repository: https://github.com/om292/document-access-control-app
+- Backend API base URL: https://document-access-control-app.onrender.com
+- Backend Swagger UI: https://document-access-control-app.onrender.com/swagger-ui/index.html
 
-Backend API base URL: `https://document-access-control-app.onrender.com`
-
-Swagger UI: `https://document-access-control-app.onrender.com/swagger-ui.html`
+The trainer's evaluation email listed the Swagger alias `https://document-access-control-app.onrender.com/swagger-ui.html`; it may redirect to the `/swagger-ui/index.html` page.
