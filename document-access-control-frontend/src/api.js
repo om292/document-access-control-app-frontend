@@ -8,6 +8,7 @@ export const routes = {
   logout: '/api/auth/logout',
   documents: '/api/documents',
   adminDocuments: '/api/admin/documents',
+  myRequests: '/api/access-requests/my',
   requests: '/api/admin/access-requests'
 };
 
